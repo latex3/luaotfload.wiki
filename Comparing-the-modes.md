@@ -20,3 +20,11 @@ Generally the modes have very different implementations and even if both impleme
 | **Hyphenation** | Only looses hyphenation opportunities if necessary | Tends to drop relatively many hyphenation point leading to worse linebreaking. |
 | **Font support** | Sometimes problematic, especially for languages and scripts less commonly used with TeX. If you encounter an issue, please report a issue. | Very good |
 | **Variable fonts** | Supported | Supported |
+
+
+## General recommendations
+
+*to be added*
+## Questions
+
+ * *Add your questions here*
