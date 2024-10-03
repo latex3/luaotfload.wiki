@@ -12,12 +12,12 @@ There are three modes:
 ## Comparision / Which to choose
 We will only compare **node** and **harf** since **base** should never be used where the others are a option.
 
-Generally the modes have very different implementations and even if both implement the same feature he details might vary. You should never depend on both modes providing identical output.
+Generally the modes have very different implementations and even if both implement the same feature the details might vary. You should never depend on both modes providing identical output.
 
 | |  **node** | **harf** |
 |-|-----------|----------|
 | **Speed** | Relatively slow, especially the first time a big font is loaded | Usually faster, especially for big fonts |
-| **Hyphenation** | Only looses hyphenation opportunities if necessary | Tends to drop relatively many hyphenation point leading to worse linebreaking. |
+| **Hyphenation** | Only loses hyphenation opportunities if necessary | Tends to drop relatively many hyphenation point leading to worse linebreaking. |
 | **Font support** | Sometimes problematic, especially for languages and scripts less commonly used with TeX. If you encounter an issue, please report a issue. | Very good |
 | **Variable fonts** | Supported | Supported |
 
